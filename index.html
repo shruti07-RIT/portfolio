@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shruti Dabade — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">SD.</div>
+  <ul class="nav-links">
+    <li><a href="#hero" onclick="nav(event,'hero')">Home</a></li>
+    <li><a href="#skills" onclick="nav(event,'skills')">Skills</a></li>
+    <li><a href="#projects" onclick="nav(event,'projects')">Projects</a></li>
+    <li><a href="#about" onclick="nav(event,'about')">About</a></li>
+  </ul>
+  <a href="https://www.linkedin.com/in/shruti-dabade" target="_blank" class="nav-cta">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+    LinkedIn
+  </a>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hero" onclick="closeMenu();goTo('hero')">Home</a>
+  <a href="#skills" onclick="closeMenu();goTo('skills')">Skills</a>
+  <a href="#projects" onclick="closeMenu();goTo('projects')">Projects</a>
+  <a href="#about" onclick="closeMenu();goTo('about')">About</a>
+  <a href="https://www.linkedin.com/in/shruti-dabade" target="_blank" onclick="closeMenu()">LinkedIn ↗</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Open to opportunities
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm
+        <span class="name">Shruti Dabade</span>
+      </h1>
+      <p class="hero-desc">
+        A passionate developer specialising in <strong>Blockchain systems</strong>,
+        <strong>full-stack web development</strong>, and
+        <strong>database engineering</strong> — building technology that actually solves real problems.
+      </p>
+      <div class="hero-btns">
+        <button class="btn btn-primary" onclick="goTo('projects')">View My Projects →</button>
+        <button class="btn btn-outline" onclick="goTo('about')">About Me</button>
+      </div>
+    </div>
+
+    <!-- PROFILE CARD -->
+    <!--
+      TO ADD YOUR PHOTO:
+      1. Save your photo as "profile.jpg" in the same folder as this file.
+      2. Replace the two lines below:
+            <div class="avatar"><img src="profile.jpg" alt="Shruti Dabade"/></div>
+         with:
+            <div class="avatar"><img src="profile.jpg" alt="Shruti Dabade"/></div>
+    -->
+    <div class="profile-card">
+      <div class="avatar"><img src="profile.jpg" alt="Shruti Dabade"/></div>
+      <p class="profile-name">Shruti Dabade</p>
+      <p class="profile-role">Developer · Blockchain · Web</p>
+      <div class="stat-grid">
+        <div class="stat"><div class="stat-num">2</div><div class="stat-label">Projects</div></div>
+        <div class="stat"><div class="stat-num">5+</div><div class="stat-label">Skills</div></div>
+        <div class="stat"><div class="stat-num">Web3</div><div class="stat-label">Focus</div></div>
+        <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Drive</div></div>
+      </div>
+      <div class="avail-pill">
+        <span style="width:7px;height:7px;border-radius:50%;background:#059669;display:inline-block;animation:pulse 2s infinite;"></span>
+        Available for internships
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="reveal">
+      <div class="line-accent"></div>
+      <div class="section-label">What I work with</div>
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <p class="section-sub">Core technical competencies developed through hands-on projects and coursework.</p>
+    </div>
+    <div class="skills-grid stagger">
+      <div class="skill-card">
+        <div class="skill-icon" style="background:#fef9c3">🐍</div>
+        <div class="skill-name">Python</div>
+        <div class="skill-desc">Scripting, automation, backend logic &amp; data processing</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon" style="background:#eef2ff">⛓️</div>
+        <div class="skill-name">Solidity</div>
+        <div class="skill-desc">Smart contract development on Ethereum &amp; EVM chains</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon" style="background:#f0fdf4">🌐</div>
+        <div class="skill-name">Web Development</div>
+        <div class="skill-desc">Full-stack apps, responsive UI, REST APIs &amp; modern frameworks</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon" style="background:#fff7ed">🗄️</div>
+        <div class="skill-name">MySQL</div>
+        <div class="skill-desc">Relational database design, complex queries &amp; optimisation</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon" style="background:#fdf2f8">💻</div>
+        <div class="skill-name">C Programming</div>
+        <div class="skill-desc">Systems programming, algorithms &amp; low-level logic</div>
+        <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="reveal">
+      <div class="line-accent"></div>
+      <div class="section-label">What I've built</div>
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-sub">Real-world systems built to solve actual problems using modern technology stacks.</p>
+    </div>
+    <div class="projects-grid stagger">
+      <div class="project-card">
+        <div class="project-num">01</div>
+        <div class="tags">
+          <span class="tag tag-blue">Blockchain</span>
+          <span class="tag tag-purple">Decentralised</span>
+          <span class="tag tag-green">Web3</span>
+        </div>
+        <h3 class="project-title">Decentralised System for Farmers</h3>
+        <p class="project-desc">A blockchain-powered identity and verification platform empowering farmers with tamper-proof digital records, trustless financial access, and transparent traceability from farm to consumer.</p>
+        <ul class="features">
+          <li>Ethereum smart contracts for farmer identity verification</li>
+          <li>IPFS-based document storage with versioning</li>
+          <li>Role-based access: farmer, validator, admin</li>
+          <li>Credit scoring system (300–900 CIBIL-style range)</li>
+          <li>Deployed on Vercel with Supabase/PostgreSQL backend</li>
+        </ul>
+        <div class="tech-row">
+          <span class="chip">Solidity</span>
+          <span class="chip">Next.js 14</span>
+          <span class="chip">Supabase</span>
+          <span class="chip">Ethereum</span>
+          <span class="chip">IPFS</span>
+          <span class="chip">Pinata</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-num">02</div>
+        <div class="tags">
+          <span class="tag tag-blue">Full-Stack</span>
+          <span class="tag tag-purple">Web App</span>
+          <span class="tag tag-green">Security</span>
+        </div>
+        <h3 class="project-title">Visitor Management System</h3>
+        <p class="project-desc">A modern role-based web application for organisations to digitalise visitor check-ins, access control, and audit logging — replacing paper registers with a secure, scalable solution.</p>
+        <ul class="features">
+          <li>Pre-registration &amp; QR code-based check-in</li>
+          <li>Real-time dashboard with live visitor tracking</li>
+          <li>Automated host notification on arrival</li>
+          <li>Full audit trails and access logs</li>
+          <li>Admin, host &amp; security guard role management</li>
+        </ul>
+        <div class="tech-row">
+          <span class="chip">HTML/CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Python</span>
+          <span class="chip">Flask</span>
+          <span class="chip">MySQL</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="reveal">
+        <div class="line-accent"></div>
+        <div class="section-label">Who I am</div>
+        <h2 class="section-title" style="margin-bottom:1.25rem">About Me</h2>
+        <div class="about-text">
+          <p>I'm <span class="hl">Shruti Dabade</span>, a developer passionate about building meaningful technology at the intersection of <span class="hl">blockchain, full-stack web development, and database engineering</span>.</p>
+          <p>My journey started with the fundamentals of C and Python, and quickly evolved into designing decentralised applications — from giving farmers verifiable digital identities to building seamless visitor management systems for organisations.</p>
+          <p>I enjoy turning complex ideas into clean, working systems — whether that's a Solidity smart contract on Ethereum Sepolia or a Flask-powered dashboard with role-based access control.</p>
+          <p>I'm currently <span class="hl">open to internships and collaboration opportunities</span> in web development, blockchain, or full-stack engineering. Let's build something meaningful together.</p>
+        </div>
+        <div class="chips">
+          <span class="chip-tag">🔗 Blockchain</span>
+          <span class="chip-tag">🌐 Web Dev</span>
+          <span class="chip-tag">🗄️ Databases</span>
+          <span class="chip-tag">🐍 Python</span>
+          <span class="chip-tag">💡 Problem Solver</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="contact-box">
+          <h3>Get in touch</h3>
+          <div class="clinks">
+            <a href="https://www.linkedin.com/in/shruti-dabade" target="_blank" class="clink">
+              <div class="cicon" style="background:#eff6ff">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div><div class="clabel">LinkedIn</div><div class="cval">linkedin.com/in/shruti-dabade</div></div>
+              <span class="carrow">→</span>
+            </a>
+            <a href="mailto:shrutidabade@gmail.com" class="clink">
+              <div class="cicon" style="background:#f0fdf4">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
+              </div>
+              <div><div class="clabel">Email</div><div class="cval">shrutidabade@gmail.com</div></div>
+              <span class="carrow">→</span>
+            </a>
+            <a href="https://github.com/shruti-dabade" target="_blank" class="clink">
+              <div class="cicon" style="background:#f5f3ff">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              </div>
+              <div><div class="clabel">GitHub</div><div class="cval">github.com/shruti-dabade</div></div>
+              <span class="carrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Designed &amp; built by <strong>Shruti Dabade</strong> &nbsp;·&nbsp; 2024 &nbsp;·&nbsp; All rights reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
